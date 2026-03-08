@@ -1,0 +1,13 @@
+README.md
+pyproject.toml
+src/scribe/__init__.py
+src/scribe/cli.py
+src/scribe/exceptions.py
+src/scribe/image_utils.py
+src/scribe/transcribe.py
+src/scribe.egg-info/PKG-INFO
+src/scribe.egg-info/SOURCES.txt
+src/scribe.egg-info/dependency_links.txt
+src/scribe.egg-info/entry_points.txt
+src/scribe.egg-info/requires.txt
+src/scribe.egg-info/top_level.txt

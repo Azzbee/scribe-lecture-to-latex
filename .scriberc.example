@@ -1,0 +1,11 @@
+# Example Scribe configuration file
+# Copy this to ~/.scriberc and customize
+
+# Default output file
+output = "notes.tex"
+
+# Default course name
+course = "My Course"
+
+# Default teacher name
+teacher = "Professor Name"

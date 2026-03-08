@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "scribe"
+version = "0.1.0"
+description = "CLI tool to transcribe handwritten lecture notes to LaTeX using Claude's vision API"
+requires-python = ">=3.8"
+dependencies = [
+    "anthropic>=0.40.0",
+    "click>=8.0.0",
+    "pillow>=10.0.0",
+    "pillow-heif>=0.13.0",
+]
+
+[project.scripts]
+scribe = "scribe.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

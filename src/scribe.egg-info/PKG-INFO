@@ -1,0 +1,9 @@
+Metadata-Version: 2.4
+Name: scribe
+Version: 0.1.0
+Summary: CLI tool to transcribe handwritten lecture notes to LaTeX using Claude's vision API
+Requires-Python: >=3.8
+Requires-Dist: anthropic>=0.40.0
+Requires-Dist: click>=8.0.0
+Requires-Dist: pillow>=10.0.0
+Requires-Dist: pillow-heif>=0.13.0
